@@ -529,6 +529,13 @@ body{
 
     z-index: 1;
 }
+
+.big-shape img{
+    height: 100%;
+    width: auto;
+    object-fit: cover;
+    z-index: 2;
+}
 /* ảnh */
 .main-img{
     position: absolute;
